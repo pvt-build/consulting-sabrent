@@ -60,6 +60,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 .sch.done{background:var(--teal);color:#fff}
 .sch.now{background:var(--gold);color:#fff;box-shadow:0 0 0 3px rgba(232,162,55,.2)}
 .sch.todo{background:var(--surf);color:var(--grey);border:0.5px solid var(--border)}
+.sch.pend{background:transparent;color:var(--grey);border:1.5px dashed rgba(180,180,180,.4)}
 
 /* BADGES */
 .bdg{display:inline-flex;align-items:center;font-size:10px;font-weight:500;padding:2px 8px;border-radius:20px;white-space:nowrap}
@@ -331,7 +332,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 <!-- ════════ PANEL ════════ -->
 <div class="page on" id="pg-overview">
 
-  <div class="slbl">Progreso — Mes 2 en curso · S8 de 8 · Programa 03/07 → 03/10</div>
+  <div class="slbl">Progreso — Mes 2 cerrado · Mes 3 arranca · S9–S12 por definir</div>
   <div class="chips-row">
     <div class="sch done">S1</div>
     <div class="sch done">S2</div>
@@ -340,7 +341,11 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
     <div class="sch done">S5</div>
     <div class="sch done">S6</div>
     <div class="sch done">S7</div>
-    <div class="sch now">S8</div>
+    <div class="sch done">S8</div>
+    <div class="sch pend">S9</div>
+    <div class="sch pend">S10</div>
+    <div class="sch pend">S11</div>
+    <div class="sch pend">S12</div>
   </div>
 
   <div class="slbl">El ecosistema · Amazon maximiza volumen — Shopify maximiza margen y marca</div>
@@ -562,12 +567,12 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
         <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.38);text-align:center;font-style:italic;line-height:1.5;max-width:130px">Jason / Scott / sistema de closing</div>
       </div>
 
-      <!-- S8 → now -->
+      <!-- S8 → done -->
       <div style="display:flex;flex-direction:column;align-items:center;gap:0;position:relative;z-index:2">
-        <div style="width:56px;height:56px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--gold),0 0 16px rgba(232,162,55,.4)">S8</div>
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S8</div>
         <div style="margin-top:12px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">30 Ago</div>
-        <div style="margin-top:8px;background:rgba(232,162,55,.15);border:0.5px solid rgba(232,162,55,.4);border-radius:20px;padding:3px 10px;font-size:10px;font-weight:500;color:var(--gold);text-align:center;white-space:nowrap">⏳ Sesión actual</div>
-        <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.38);text-align:center;font-style:italic;line-height:1.5;max-width:130px">Upfront · FOMO · Oferta irresistible</div>
+        <div style="margin-top:8px;background:rgba(62,180,137,.12);border:0.5px solid rgba(62,180,137,.3);border-radius:20px;padding:3px 10px;font-size:10px;font-weight:500;color:var(--teal);text-align:center;white-space:nowrap">🔓 El pivot</div>
+        <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.38);text-align:center;font-style:italic;line-height:1.5;max-width:130px">De operadora → consultora de su nicho</div>
       </div>
 
     </div>
@@ -598,12 +603,12 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 
       <!-- Ahora -->
       <div>
-        <div style="font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:12px">Así estás hoy · Sem 4</div>
+        <div style="font-size:10px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:12px">Así estás hoy · S8 cerrada</div>
         <div style="display:flex;flex-direction:column;gap:7px">
-          <div style="display:flex;align-items:center;gap:8px"><div style="width:6px;height:6px;border-radius:50%;background:var(--teal);flex-shrink:0"></div><span style="font-size:12px;color:rgba(255,255,255,.7)">$4,900 · email + pop-up en 15 días</span></div>
-          <div style="display:flex;align-items:center;gap:8px"><div style="width:6px;height:6px;border-radius:50%;background:var(--teal);flex-shrink:0"></div><span style="font-size:12px;color:rgba(255,255,255,.7)">7,000 clics Google Shopping trazables</span></div>
-          <div style="display:flex;align-items:center;gap:8px"><div style="width:6px;height:6px;border-radius:50%;background:var(--teal);flex-shrink:0"></div><span style="font-size:12px;color:rgba(255,255,255,.7)">Ecosistema claro · cada canal con su rol</span></div>
-          <div style="display:flex;align-items:center;gap:8px"><div style="width:6px;height:6px;border-radius:50%;background:var(--teal);flex-shrink:0"></div><span style="font-size:12px;color:rgba(255,255,255,.7)">Preguntas al consultor: "vengo a validar"</span></div>
+          <div style="display:flex;align-items:center;gap:8px"><div style="width:6px;height:6px;border-radius:50%;background:var(--teal);flex-shrink:0"></div><span style="font-size:12px;color:rgba(255,255,255,.7)">Engine de Ori/Sabrent construido y corriendo</span></div>
+          <div style="display:flex;align-items:center;gap:8px"><div style="width:6px;height:6px;border-radius:50%;background:var(--teal);flex-shrink:0"></div><span style="font-size:12px;color:rgba(255,255,255,.7)">2 leads propios activos (Jason + Scott)</span></div>
+          <div style="display:flex;align-items:center;gap:8px"><div style="width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0"></div><span style="font-size:12px;color:rgba(255,255,255,.7)">Construyendo modelo de consultoría broker/botes</span></div>
+          <div style="display:flex;align-items:center;gap:8px"><div style="width:6px;height:6px;border-radius:50%;background:var(--gold);flex-shrink:0"></div><span style="font-size:12px;color:rgba(255,255,255,.7)">Mes 3 = su Founder OS · ICP · oferta propia</span></div>
         </div>
       </div>
 
@@ -612,7 +617,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
     <!-- Cita cierre -->
     <div style="margin-top:20px;border-top:0.5px solid rgba(255,255,255,.06);padding-top:16px;display:flex;align-items:center;gap:12px">
       <div style="width:3px;height:40px;background:var(--warm);border-radius:2px;flex-shrink:0"></div>
-      <div style="font-size:13px;color:rgba(255,255,255,.5);font-style:italic;line-height:1.6">"En una sesión pasamos de hablar de un flujo roto a preguntarnos qué pasa más allá de Sabrent. Eso no es un mes de tareas — es un cambio de perspectiva."</div>
+      <div style="font-size:13px;color:rgba(255,255,255,.5);font-style:italic;line-height:1.6">"Entramos a entender el negocio de Sabrent. Salimos construyendo el tuyo. Eso no son 8 semanas de consultoría — es el inicio de tu propio modelo."</div>
     </div>
 
   </div>
@@ -655,47 +660,58 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 
 
   <!-- GHOST SESSIONS · MES 3 -->
-  <div class="slbl" style="margin-top:24px;opacity:.5">Mes 3 · por venir · S9–S12</div>
-  <div style="opacity:.38;pointer-events:none">
+  <div class="slbl" style="margin-top:24px">Mes 3 · Sep–Oct · S9–S12 · Founder OS de Kathe</div>
+  <div style="background:var(--surf);border:0.5px solid var(--border);border-radius:12px;padding:14px 18px;margin-bottom:16px;display:flex;gap:12px;align-items:flex-start">
+    <div style="font-size:20px;flex-shrink:0">🧭</div>
+    <div style="font-size:12.5px;color:var(--ink);line-height:1.7">
+      <strong style="color:var(--dark)">El giro ya ocurrió.</strong> S1–S8 construimos el engine de Sabrent/Ori y entrenamos el músculo comercial. Mes 3 es diferente: el foco pasa a <strong>su propio negocio de consultoría</strong> — el modelo que va a venderle a brokers y dealers del nicho botes. Sabrent sigue como contexto y caso de prueba, no como centro de las sesiones.
+    </div>
+  </div>
+
+  <div style="opacity:.5;pointer-events:none">
 
     <div class="week-card future" style="border-left:2px dashed rgba(180,180,180,.3)">
       <div class="week-hd">
         <div class="week-info">
-          <div class="week-title" style="color:var(--grey)">S9 — Por definir</div>
-          <div class="week-date">~26 Ago · Mes 3</div>
+          <div class="week-title" style="color:var(--grey)">S9 — Founder OS · Avatar + ICP definitivo</div>
+          <div class="week-date">~06 Sep · Mes 3</div>
         </div>
         <span class="bdg grey">Pendiente</span>
       </div>
+      <div class="week-toggle" style="color:var(--grey);font-size:11px;padding:6px 0 2px">Definir a quién le vende (broker, dealer, ambos), qué dolor resuelve mejor y cómo se diferencia. Closing de Jason/Scott como primer caso real.</div>
     </div>
 
     <div class="week-card future" style="border-left:2px dashed rgba(180,180,180,.3)">
       <div class="week-hd">
         <div class="week-info">
-          <div class="week-title" style="color:var(--grey)">S10 — Por definir</div>
-          <div class="week-date">~02 Sep · Mes 3</div>
+          <div class="week-title" style="color:var(--grey)">S10 — Modelo de consultoría · estructura + precio</div>
+          <div class="week-date">~13 Sep · Mes 3</div>
         </div>
         <span class="bdg grey">Pendiente</span>
       </div>
+      <div class="week-toggle" style="color:var(--grey);font-size:11px;padding:6px 0 2px">Qué entrega, cómo se entrega, cuánto cuesta. Micro-wins por fase. El primer cliente (Jason) como caso piloto — documentar para replicar.</div>
     </div>
 
     <div class="week-card future" style="border-left:2px dashed rgba(180,180,180,.3)">
       <div class="week-hd">
         <div class="week-info">
-          <div class="week-title" style="color:var(--grey)">S11 — Por definir</div>
-          <div class="week-date">~09 Sep · Mes 3</div>
+          <div class="week-title" style="color:var(--grey)">S11 — Contenido + cierre de pipeline</div>
+          <div class="week-date">~20 Sep · Mes 3</div>
         </div>
         <span class="bdg grey">Pendiente</span>
       </div>
+      <div class="week-toggle" style="color:var(--grey);font-size:11px;padding:6px 0 2px">Contenido ya producido → publicar y medir. Nuevos leads del nicho. Posicionamiento como consultora de marketing digital para el mercado náutico.</div>
     </div>
 
     <div class="week-card future" style="border-left:2px dashed rgba(180,180,180,.3)">
       <div class="week-hd">
         <div class="week-info">
-          <div class="week-title" style="color:var(--grey)">S12 — Cierre de programa</div>
-          <div class="week-date">~16 Sep · Semana 12</div>
+          <div class="week-title" style="color:var(--grey)">S12 — Cierre + decisión Q4</div>
+          <div class="week-date">~27 Sep · Mes 3</div>
         </div>
         <span class="bdg grey">Pendiente</span>
       </div>
+      <div class="week-toggle" style="color:var(--grey);font-size:11px;padding:6px 0 2px">Balance del programa completo. Primer cliente de consultoría cerrado o en pipeline avanzado. Decisión: renovación / expansión / standalone.</div>
     </div>
 
   </div>
@@ -1475,9 +1491,9 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 
   <!-- HERO -->
   <div style="background:var(--dark);border-radius:16px;padding:28px 24px;margin-bottom:20px;text-align:center">
-    <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:12px">Mes 2 · Agosto · S8 de 8 · Activo</div>
-    <div style="font-size:22px;font-weight:600;color:#fff;line-height:1.3;margin-bottom:8px">Foundation lista.<br>Ahora el foco es acquisition.</div>
-    <div style="font-size:13px;color:rgba(255,255,255,.5);line-height:1.6;max-width:520px;margin:0 auto">Email generando $4,900, Google Shopping con 7K clicks, unit economics cerradas. Agosto arranca con un objetivo claro: 500 nuetú clientes con Blowzer X6 y la skill de cierre operando en paralelo.</div>
+    <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:12px">Mes 3 · Sep–Oct · S9–S12 · En construcción</div>
+    <div style="font-size:22px;font-weight:600;color:#fff;line-height:1.3;margin-bottom:8px">El engine de Ori está andando.<br>Ahora construimos el tuyo.</div>
+    <div style="font-size:13px;color:rgba(255,255,255,.5);line-height:1.6;max-width:520px;margin:0 auto">S8 cerró con dos leads activos (Jason/Scott) y el modelo de consultoría para el nicho de botes tomando forma. Mes 3 = Founder OS completo: avatar, servicios, precio y el primer cliente de consultoría propio cerrado.</div>
   </div>
 
   <!-- RESULTADO DEL MES -->
