@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Sabrent · Panel Consultoría DTC</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600;700&family=Instrument+Serif:ital@1&display=swap');
 
 :root{
   --bg:#F5F8FC;--surf:#FFFFFF;
@@ -23,7 +23,7 @@
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:clip;max-width:100%}
-body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.6;min-height:100vh;padding-bottom:80px;overflow-x:clip;max-width:100%;position:relative}
+body{font-family:'Inter Tight',sans-serif;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.6;min-height:100vh;padding-bottom:80px;overflow-x:clip;max-width:100%;position:relative}
 
 /* TOPBAR */
 .topbar{position:sticky;top:0;z-index:300;background:var(--dark);display:flex;align-items:center;padding:0 16px;height:52px;box-shadow:0 2px 12px rgba(0,0,0,.2);border-bottom:1px solid rgba(255,255,255,.07)}
@@ -51,12 +51,12 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 /* PAGES */
 .page{display:none;max-width:900px;margin:0 auto;padding:24px 20px 40px}
 .page.on{display:block}
-.slbl{font-family:'DM Mono',monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--warm);margin-bottom:8px;margin-top:24px}
+.slbl{font-family:'Inter Tight',sans-serif;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--warm);margin-bottom:8px;margin-top:24px}
 .slbl:first-child{margin-top:0}
 
 /* CHIPS */
 .chips-row{display:flex;gap:4px;margin-bottom:22px;flex-wrap:wrap}
-.sch{width:40px;height:26px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:10px;font-weight:500;cursor:default;flex-shrink:0}
+.sch{width:40px;height:26px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:10px;font-weight:500;cursor:default;flex-shrink:0}
 .sch.done{background:var(--teal);color:#fff}
 .sch.now{background:var(--gold);color:#fff;box-shadow:0 0 0 3px rgba(232,162,55,.2)}
 .sch.todo{background:var(--surf);color:var(--grey);border:0.5px solid var(--border)}
@@ -105,7 +105,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 .prob-text strong{color:rgba(255,255,255,.85)}
 .prob-stats{display:flex;gap:16px;margin-top:12px;flex-wrap:wrap}
 .prob-sv{font-size:20px;font-weight:500;color:var(--teal);line-height:1}
-.prob-sl{font-size:9px;color:rgba(255,255,255,.35);font-family:'DM Mono',monospace;letter-spacing:.06em;text-transform:uppercase;margin-top:2px}
+.prob-sl{font-size:9px;color:rgba(255,255,255,.35);font-family:'Inter Tight',sans-serif;letter-spacing:.06em;text-transform:uppercase;margin-top:2px}
 
 /* BOTTLENECKS */
 .bn-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:9px;margin-bottom:20px}
@@ -116,7 +116,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 .bn-n.c{background:var(--red)}.bn-n.w{background:var(--orange)}.bn-n.i{background:var(--teal)}
 .bn-title{font-size:12px;font-weight:600;color:var(--dark)}
 .bn-text{font-size:11.5px;color:var(--grey);line-height:1.6;margin-bottom:5px}
-.bn-imp{font-size:10.5px;font-weight:500;font-family:'DM Mono',monospace}
+.bn-imp{font-size:10.5px;font-weight:500;font-family:'Inter Tight',sans-serif}
 .bn-imp.c{color:var(--red-dk)}.bn-imp.w{color:var(--orange-dk)}.bn-imp.i{color:var(--teal-dk)}
 
 /* STACK */
@@ -130,13 +130,13 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 .rm-track{display:flex;align-items:flex-start;min-width:660px;position:relative}
 .rm-track::before{content:'';position:absolute;top:16px;left:17px;right:17px;height:2px;background:var(--border);z-index:0}
 .rm-node{display:flex;flex-direction:column;align-items:center;flex:1;min-width:52px;position:relative;z-index:1}
-.rm-dot{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:10px;font-weight:500;margin-bottom:7px;border:2px solid transparent;flex-shrink:0}
+.rm-dot{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:10px;font-weight:500;margin-bottom:7px;border:2px solid transparent;flex-shrink:0}
 .rm-dot.done{background:var(--teal);border-color:var(--teal);color:#fff}
 .rm-dot.now{background:var(--gold);border-color:var(--gold);color:#fff;box-shadow:0 0 0 5px rgba(232,162,55,.18)}
 .rm-dot.future{background:var(--bg);border-color:var(--border);color:var(--grey)}
 .rm-lbl{font-size:9px;font-weight:600;color:var(--ink);text-align:center;line-height:1.3;margin-bottom:2px;max-width:60px}
 .rm-lbl.mt{color:var(--grey);font-weight:400}
-.rm-sub{font-family:'DM Mono',monospace;font-size:8px;color:var(--grey);text-align:center}
+.rm-sub{font-family:'Inter Tight',sans-serif;font-size:8px;color:var(--grey);text-align:center}
 
 /* PHASE CARDS */
 .phase-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
@@ -145,7 +145,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 .phase-card.m2{border-top-color:var(--gold)}
 .phase-card.m3{border-top-color:var(--violet)}
 .phase-hd{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:8px;flex-wrap:wrap}
-.phase-tag{font-family:'DM Mono',monospace;font-size:10px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--grey)}
+.phase-tag{font-family:'Inter Tight',sans-serif;font-size:10px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--grey)}
 .phase-title{font-size:13.5px;font-weight:600;color:var(--dark);line-height:1.35;margin-bottom:6px}
 .phase-text{font-size:11.5px;color:var(--grey);line-height:1.6;margin-bottom:10px}
 .phase-tags{display:flex;flex-wrap:wrap;gap:4px}
@@ -170,7 +170,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 .week-hd{display:flex;align-items:flex-start;gap:10px}
 .week-info{flex:1}
 .week-title{font-size:13.5px;font-weight:600;color:var(--dark);line-height:1.3;margin-bottom:2px}
-.week-date{font-family:'DM Mono',monospace;font-size:9.5px;color:var(--grey)}
+.week-date{font-family:'Inter Tight',sans-serif;font-size:9.5px;color:var(--grey)}
 .week-toggle{font-size:10.5px;color:var(--warm);font-weight:500;margin-top:8px;display:flex;align-items:center;gap:4px}
 .week-toggle-icon{transition:transform .2s;display:inline-block}
 .week-card.open .week-toggle-icon{transform:rotate(180deg)}
@@ -190,7 +190,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 .qa-card:hover{box-shadow:0 2px 12px rgba(0,0,0,.06)}
 .qa-card.broken-q{border-left:3px solid var(--red)}
 .qa-hd{display:flex;align-items:center;gap:10px}
-.qa-n{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:11px;font-weight:600;color:#fff;flex-shrink:0}
+.qa-n{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:11px;font-weight:600;color:#fff;flex-shrink:0}
 .qa-title{font-size:14px;font-weight:600;color:var(--dark)}
 .qa-icon{font-size:11px;color:var(--grey);transition:transform .2s;flex-shrink:0;margin-left:8px}
 .qa-card.open .qa-icon{transform:rotate(180deg)}
@@ -203,13 +203,13 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 /* ENGINE TABLE */
 .eng-table{width:100%;border-collapse:collapse;background:var(--surf);border-radius:12px;overflow:hidden;border:0.5px solid var(--border);margin-bottom:20px}
 .eng-table thead{background:var(--dark)}
-.eng-table thead th{padding:10px 13px;text-align:left;font-family:'DM Mono',monospace;font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.35);font-weight:500}
+.eng-table thead th{padding:10px 13px;text-align:left;font-family:'Inter Tight',sans-serif;font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.35);font-weight:500}
 .eng-table tbody tr{border-bottom:0.5px solid var(--border);transition:background .12s}
 .eng-table tbody tr:last-child{border-bottom:none}
 .eng-table tbody tr:hover{background:var(--bg)}
 .eng-table tbody tr.broken{background:rgba(226,80,58,.025)}
 .eng-table td{padding:11px 13px;font-size:11.5px;vertical-align:top}
-.sdot{width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:8px;font-weight:500;color:#fff;flex-shrink:0}
+.sdot{width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:8px;font-weight:500;color:#fff;flex-shrink:0}
 .sname{font-size:12.5px;font-weight:600;color:var(--dark)}
 .sgap{font-size:11px;color:var(--grey);line-height:1.5}
 
@@ -235,7 +235,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 
 .rm-uc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:8px;margin-top:14px}
 .rm-uc{background:var(--bg);border:0.5px solid var(--border);border-radius:9px;padding:12px 14px;opacity:.6}
-.rm-uc-num{font-family:'DM Mono',monospace;font-size:9px;color:var(--grey);margin-bottom:4px}
+.rm-uc-num{font-family:'Inter Tight',sans-serif;font-size:9px;color:var(--grey);margin-bottom:4px}
 .rm-uc-title{font-size:12px;font-weight:500;color:var(--ink);margin-bottom:5px;line-height:1.3}
 .rm-uc-chips{display:flex;flex-wrap:wrap;gap:3px}
 
@@ -518,48 +518,48 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 
       <!-- S1 -->
       <div style="display:flex;flex-direction:column;align-items:center;gap:0;position:relative;z-index:2">
-        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S1</div>
-        <div style="margin-top:12px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">03 Jul</div>
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S1</div>
+        <div style="margin-top:12px;font-family:'Inter Tight',sans-serif;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">03 Jul</div>
         <div style="margin-top:8px;background:rgba(62,180,137,.12);border:0.5px solid rgba(62,180,137,.3);border-radius:20px;padding:3px 10px;font-size:10px;font-weight:500;color:var(--teal);text-align:center;white-space:nowrap">🔓 Claridad ecosistema</div>
         <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.38);text-align:center;font-style:italic;line-height:1.5;max-width:130px">"¿Dónde está el problema real?"</div>
       </div>
 
       <!-- S2 -->
       <div style="display:flex;flex-direction:column;align-items:center;gap:0;position:relative;z-index:2">
-        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S2</div>
-        <div style="margin-top:12px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">10 Jul</div>
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S2</div>
+        <div style="margin-top:12px;font-family:'Inter Tight',sans-serif;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">10 Jul</div>
         <div style="margin-top:8px;background:rgba(62,180,137,.12);border:0.5px solid rgba(62,180,137,.3);border-radius:20px;padding:3px 10px;font-size:10px;font-weight:500;color:var(--teal);text-align:center;white-space:nowrap">🔓 Unit economics</div>
         <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.38);text-align:center;font-style:italic;line-height:1.5;max-width:130px">"¿Cuánto puedo perder en esto?"</div>
       </div>
 
       <!-- S3 -->
       <div style="display:flex;flex-direction:column;align-items:center;gap:0;position:relative;z-index:2">
-        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S3</div>
-        <div style="margin-top:12px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">17 Jul</div>
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S3</div>
+        <div style="margin-top:12px;font-family:'Inter Tight',sans-serif;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">17 Jul</div>
         <div style="margin-top:8px;background:rgba(62,180,137,.12);border:0.5px solid rgba(62,180,137,.3);border-radius:20px;padding:3px 10px;font-size:10px;font-weight:500;color:var(--teal);text-align:center;white-space:nowrap">🔓 El cuello está arriba</div>
         <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.38);text-align:center;font-style:italic;line-height:1.5;max-width:130px">"Llegué con mis primeros números"</div>
       </div>
 
       <!-- S4 → done -->
       <div style="display:flex;flex-direction:column;align-items:center;gap:0;position:relative;z-index:2">
-        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S4</div>
-        <div style="margin-top:12px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">22 Jul</div>
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S4</div>
+        <div style="margin-top:12px;font-family:'Inter Tight',sans-serif;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">22 Jul</div>
         <div style="margin-top:8px;background:rgba(62,180,137,.12);border:0.5px solid rgba(62,180,137,.3);border-radius:20px;padding:3px 10px;font-size:10px;font-weight:500;color:var(--teal);text-align:center;white-space:nowrap">⚡ Criterio propio</div>
         <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.38);text-align:center;font-style:italic;line-height:1.5;max-width:130px">"¿Qué sigue más allá de Sabrent?"</div>
       </div>
 
       <!-- S5 → done -->
       <div style="display:flex;flex-direction:column;align-items:center;gap:0;position:relative;z-index:2">
-        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S5</div>
-        <div style="margin-top:12px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">04 Ago</div>
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S5</div>
+        <div style="margin-top:12px;font-family:'Inter Tight',sans-serif;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">04 Ago</div>
         <div style="margin-top:8px;background:rgba(62,180,137,.12);border:0.5px solid rgba(62,180,137,.3);border-radius:20px;padding:3px 10px;font-size:10px;font-weight:500;color:var(--teal);text-align:center;white-space:nowrap">🚀 Acquisition ON</div>
         <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.38);text-align:center;font-style:italic;line-height:1.5;max-width:130px">"Mes 2 · ya no opero, vendo"</div>
       </div>
 
       <!-- S6 → now -->
       <div style="display:flex;flex-direction:column;align-items:center;gap:0;position:relative;z-index:2">
-        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S6</div>
-        <div style="margin-top:12px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">11 Ago</div>
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S6</div>
+        <div style="margin-top:12px;font-family:'Inter Tight',sans-serif;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">11 Ago</div>
         <div style="margin-top:8px;background:rgba(62,180,137,.12);border:0.5px solid rgba(62,180,137,.3);border-radius:20px;padding:3px 10px;font-size:10px;font-weight:500;color:var(--teal);text-align:center;white-space:nowrap">🧭 Dónde está el valor</div>
         <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.38);text-align:center;font-style:italic;line-height:1.5;max-width:130px">"No está en los $262 — está en el engine"</div>
       </div>
@@ -567,16 +567,16 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 
       <!-- S7 → done -->
       <div style="display:flex;flex-direction:column;align-items:center;gap:0;position:relative;z-index:2">
-        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S7</div>
-        <div style="margin-top:12px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">21 Ago</div>
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S7</div>
+        <div style="margin-top:12px;font-family:'Inter Tight',sans-serif;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">21 Ago</div>
         <div style="margin-top:8px;background:rgba(62,180,137,.12);border:0.5px solid rgba(62,180,137,.3);border-radius:20px;padding:3px 10px;font-size:10px;font-weight:500;color:var(--teal);text-align:center;white-space:nowrap">🔥 Cierre de leads</div>
         <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.38);text-align:center;font-style:italic;line-height:1.5;max-width:130px">Jason / Scott / sistema de closing</div>
       </div>
 
       <!-- S8 → done -->
       <div style="display:flex;flex-direction:column;align-items:center;gap:0;position:relative;z-index:2">
-        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'DM Mono',monospace;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S8</div>
-        <div style="margin-top:12px;font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">30 Ago</div>
+        <div style="width:56px;height:56px;border-radius:50%;background:var(--teal);display:flex;align-items:center;justify-content:center;font-family:'Inter Tight',sans-serif;font-size:13px;font-weight:500;color:#fff;border:3px solid var(--dark);box-shadow:0 0 0 2px var(--teal)">S8</div>
+        <div style="margin-top:12px;font-family:'Inter Tight',sans-serif;font-size:9px;letter-spacing:.1em;color:rgba(255,255,255,.3);text-align:center">30 Ago</div>
         <div style="margin-top:8px;background:rgba(62,180,137,.12);border:0.5px solid rgba(62,180,137,.3);border-radius:20px;padding:3px 10px;font-size:10px;font-weight:500;color:var(--teal);text-align:center;white-space:nowrap">🔓 El pivot</div>
         <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.38);text-align:center;font-style:italic;line-height:1.5;max-width:130px">De operadora → consultora de su nicho</div>
       </div>
@@ -1237,7 +1237,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 
   <div class="slbl">Cuánto podemos ceder a Meta · por unidad</div>
   <div style="background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:14px 12px;margin-bottom:20px">
-    <svg viewBox="0 0 640 278" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:DM Sans,sans-serif">
+    <svg viewBox="0 0 640 278" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:'Inter Tight',sans-serif">
 <text x="150" y="22" font-size="13" font-weight="700" fill="#18202E">Cuánto podemos ceder a Meta · por unidad (USD)</text>
 <line x1="150.0" y1="38" x2="150.0" y2="254" stroke="#E4E8EF" stroke-width="1"/>
 <text x="150.0" y="268" text-anchor="middle" font-size="9" fill="#4A5568">$0</text>
@@ -1278,7 +1278,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 
   <div class="slbl">Desglose de costos por producto · totales del año móvil</div>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:20px">
-    <div style="background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px"><svg viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:DM Sans,sans-serif">
+    <div style="background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px"><svg viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:'Inter Tight',sans-serif">
 <text x="150.0" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#18202E">Voltik</text>
 <rect x="40" y="64.0" width="90" height="326.0" fill="#0B6CF0" rx="2"/>
 <text x="85.0" y="58.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#18202E">Ventas $954,245</text>
@@ -1299,7 +1299,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 <line x1="30" y1="390" x2="290" y2="390" stroke="#18202E" stroke-width="1"/>
 <text x="209.0" y="386.0" text-anchor="middle" font-size="9" fill="#4A5568">Costos $917,712</text>
 </svg></div>
-    <div style="background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px"><svg viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:DM Sans,sans-serif">
+    <div style="background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px"><svg viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:'Inter Tight',sans-serif">
 <text x="150.0" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#18202E">Blowzer X6</text>
 <rect x="40" y="64.0" width="90" height="326.0" fill="#0B6CF0" rx="2"/>
 <text x="85.0" y="58.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#18202E">Ventas $2,450</text>
@@ -1315,7 +1315,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 <line x1="30" y1="390" x2="290" y2="390" stroke="#18202E" stroke-width="1"/>
 <text x="209.0" y="386.0" text-anchor="middle" font-size="9" fill="#4A5568">Costos $3,377</text>
 </svg></div>
-    <div style="background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px"><svg viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:DM Sans,sans-serif">
+    <div style="background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:12px"><svg viewBox="0 0 300 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:'Inter Tight',sans-serif">
 <text x="150.0" y="20" text-anchor="middle" font-size="13" font-weight="700" fill="#18202E">ChillyPop</text>
 <rect x="40" y="64.0" width="90" height="326.0" fill="#0B6CF0" rx="2"/>
 <text x="85.0" y="58.0" text-anchor="middle" font-size="10.5" font-weight="700" fill="#18202E">Ventas $22,374</text>
@@ -1534,7 +1534,7 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);font
 
   <!-- HERO FOUNDER -->
   <div style="background:var(--dark);border-radius:16px;padding:28px 24px;margin-bottom:20px">
-    <div style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:10px">Founder OS · Kathe GMDS · Mes 3</div>
+    <div style="font-family:'Inter Tight',sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:10px">Founder OS · Kathe GMDS · Mes 3</div>
     <div style="font-size:20px;font-weight:600;color:#fff;line-height:1.3;margin-bottom:8px">El negocio de Sabrent es el caso de prueba.<br>El tuyo propio está por construirse.</div>
     <div style="font-size:12.5px;color:rgba(255,255,255,.5);line-height:1.6">Mes 3 pivota: de operadora del engine ajeno a consultora de su propio nicho. El modelo existe — Patricio lo hizo con ella. Ahora lo replica para brokers y dealers del mercado náutico.</div>
   </div>
